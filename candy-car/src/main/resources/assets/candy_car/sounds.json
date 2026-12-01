@@ -1,0 +1,32 @@
+{
+  "car_start": {
+    "category": "neutral",
+    "sounds": [
+      "candy_car:car_start"
+    ]
+  },
+  "car_idle": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "candy_car:car_idle",
+        "stream": false
+      }
+    ]
+  },
+  "car_drive": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "candy_car:car_drive",
+        "stream": false
+      }
+    ]
+  },
+  "car_horn": {
+    "category": "neutral",
+    "sounds": [
+      "candy_car:car_horn"
+    ]
+  }
+}

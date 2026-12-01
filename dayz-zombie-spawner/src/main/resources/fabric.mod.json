@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "dayz-zombie-spawner",
+  "version": "${version}",
+  "name": "DayZ Zombie Spawner",
+  "description": "Spawns distinct DayZ zombies around loot spawners on streets, eliminates natural wilderness zombies.",
+  "authors": [
+    "iamwhitecandy"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.dayz.zombies.DayZZombieSpawnerMod"
+    ]
+  },
+  "mixins": [
+    "dayz_zombies.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

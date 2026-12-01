@@ -1,0 +1,7 @@
+{
+  "enabled": true,
+  "apiUrl": "https://your-domain.example.com",
+  "apiKey": "YOUR_API_KEY",
+  "telegramBotUsername": "YOUR_TELEGRAM_BOT",
+  "timeoutSeconds": 5
+}

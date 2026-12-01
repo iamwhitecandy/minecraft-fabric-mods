@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "candy_medicine",
+  "version": "${version}",
+  "name": "Candy Medicine",
+  "description": "Realistic medical system: bone fractures from falls, bleeding on taking damage, bandages, morphine, and natural healing.",
+  "authors": [
+    "iamwhitecandy"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/candy_medicine/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.servercandy.medicine.CandyMedicineMod"
+    ],
+    "client": [
+      "com.servercandy.medicine.client.CandyMedicineClient"
+    ]
+  },
+  "mixins": [
+    "candy_medicine.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

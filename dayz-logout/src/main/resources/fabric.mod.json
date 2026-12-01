@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "dayzlogout",
+  "version": "${version}",
+  "name": "DayZ Logout",
+  "description": "DayZ-style safe logout and combat logging prevention for Fabric 1.21.1",
+  "authors": [
+    "iamwhitecandy"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.servercandy.dayzlogout.DayZLogoutMod"
+    ],
+    "client": [
+      "com.servercandy.dayzlogout.client.DayZLogoutClient"
+    ]
+  },
+  "mixins": [
+    "dayzlogout.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

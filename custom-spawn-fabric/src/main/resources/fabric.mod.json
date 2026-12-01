@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "customspawn",
+  "version": "${version}",
+  "name": "Custom Spawn Points",
+  "description": "Configurable spawn locations and radius for first join and respawn.",
+  "authors": [
+    "iamwhitecandy"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.customspawn.CustomSpawnMod"
+    ]
+  },
+  "mixins": [
+    "customspawn.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

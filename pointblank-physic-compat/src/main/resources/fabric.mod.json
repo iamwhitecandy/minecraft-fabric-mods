@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "pointblank-physic-compat",
+  "version": "1.0.0",
+  "name": "PointBlank Physic Compat",
+  "description": "Fixes PointBlank weapons clipping into blocks, eliminates continuous spinning carousel, and adds weapon unloading",
+  "authors": [
+    "iamwhitecandy"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.servercandy.pointblankcompat.PointBlankCompatMod"
+    ],
+    "client": [
+      "com.servercandy.pointblankcompat.PointBlankCompatClient"
+    ]
+  },
+  "mixins": [
+    "pointblank-physic-compat.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21"
+  }
+}

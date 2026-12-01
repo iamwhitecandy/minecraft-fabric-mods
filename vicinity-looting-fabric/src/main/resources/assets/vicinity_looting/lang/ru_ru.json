@@ -1,0 +1,5 @@
+{
+  "gui.vicinity_looting.title": "Рядом",
+  "gui.vicinity_looting.empty": "Поблизости пусто",
+  "gui.vicinity_looting.hint": "ЛКМ: Взять | Shift+ЛКМ: Забрать стак"
+}

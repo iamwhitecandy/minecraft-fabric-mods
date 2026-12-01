@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.dayz.zombies.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "LootSpawnerBlockEntityMixin",
+    "ZombieEntityMixin",
+    "MobEntityMixin",
+    "ServerWorldMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

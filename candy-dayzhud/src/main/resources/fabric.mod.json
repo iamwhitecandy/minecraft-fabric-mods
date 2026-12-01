@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "candy_dayzhud",
+  "version": "${version}",
+  "name": "Candy DayZ HUD",
+  "description": "DayZ Standalone style survival HUD by ServerCandy for Minecraft Fabric 1.21.1. Custom HP, Hunger, Thirst, and Armor indicators with dynamic chevrons, removing vanilla XP.",
+  "authors": [
+    "iamwhitecandy"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/candy_dayzhud/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.servercandy.dayzhud.CandyDayzHudClient"
+    ]
+  },
+  "mixins": [
+    "candy_dayzhud.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "toughasnails": "*"
+  }
+}

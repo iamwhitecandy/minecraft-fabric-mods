@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.servercandy.cleanui.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ToastManagerMixin",
+    "AccessibilityOnboardingScreenMixin",
+    "ResourcePackProfileMixin",
+    "ResourcePackManagerMixin",
+    "PackScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

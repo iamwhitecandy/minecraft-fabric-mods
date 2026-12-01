@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "candy_zones",
+  "version": "${version}",
+  "name": "candy-zones",
+  "description": "Customizable DayZ-style safezones and rule zones with circular and rectangular boundaries, per-zone rule flags, admin commands, and notifications.",
+  "authors": [
+    "iamwhitecandy"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.servercandy.zones.CandyZonesMod"
+    ]
+  },
+  "mixins": [
+    "candy_zones.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "candy_car": "*",
+    "pointblank": "*",
+    "dayz-zombie-spawner": "*"
+  }
+}

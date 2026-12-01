@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.servercandy.pointblankcompat.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "plugin": "com.servercandy.pointblankcompat.mixin.CompatMixinPlugin",
+  "client": [
+    "ItemPhysicClientMixin",
+    "MiscUtilCrashFixMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

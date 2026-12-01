@@ -1,0 +1,10 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "top": "candy_car:block/car_workshop_top",
+    "bottom": "candy_car:block/car_workshop_bottom",
+    "front": "candy_car:block/car_workshop_front",
+    "side": "candy_car:block/car_workshop_side",
+    "particle": "candy_car:block/car_workshop_top"
+  }
+}

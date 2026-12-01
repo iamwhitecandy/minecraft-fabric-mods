@@ -1,0 +1,784 @@
+{
+  "items": [
+    {
+      "id": "food_bread",
+      "itemId": "minecraft:bread",
+      "category": "FOOD",
+      "count": 4,
+      "buyCoin": "IRON",
+      "buyCost": 2,
+      "sellCoin": "IRON",
+      "sellEarn": 1
+    },
+    {
+      "id": "food_apple",
+      "itemId": "minecraft:apple",
+      "category": "FOOD",
+      "count": 4,
+      "buyCoin": "IRON",
+      "buyCost": 2,
+      "sellCoin": "IRON",
+      "sellEarn": 1
+    },
+    {
+      "id": "food_carrot",
+      "itemId": "minecraft:carrot",
+      "category": "FOOD",
+      "count": 4,
+      "buyCoin": "IRON",
+      "buyCost": 2,
+      "sellCoin": "IRON",
+      "sellEarn": 1
+    },
+    {
+      "id": "food_baked_potato",
+      "itemId": "minecraft:baked_potato",
+      "category": "FOOD",
+      "count": 4,
+      "buyCoin": "IRON",
+      "buyCost": 2,
+      "sellCoin": "IRON",
+      "sellEarn": 1
+    },
+    {
+      "id": "food_cooked_beef",
+      "itemId": "minecraft:cooked_beef",
+      "category": "FOOD",
+      "count": 2,
+      "buyCoin": "IRON",
+      "buyCost": 4,
+      "sellCoin": "IRON",
+      "sellEarn": 2
+    },
+    {
+      "id": "food_cooked_porkchop",
+      "itemId": "minecraft:cooked_porkchop",
+      "category": "FOOD",
+      "count": 2,
+      "buyCoin": "IRON",
+      "buyCost": 4,
+      "sellCoin": "IRON",
+      "sellEarn": 2
+    },
+    {
+      "id": "food_apple_juice",
+      "itemId": "toughasnails:apple_juice",
+      "category": "FOOD",
+      "count": 1,
+      "buyCoin": "IRON",
+      "buyCost": 3,
+      "sellCoin": "IRON",
+      "sellEarn": 1
+    },
+    {
+      "id": "food_melon_juice",
+      "itemId": "toughasnails:melon_juice",
+      "category": "FOOD",
+      "count": 1,
+      "buyCoin": "IRON",
+      "buyCost": 3,
+      "sellCoin": "IRON",
+      "sellEarn": 1
+    },
+    {
+      "id": "food_copper_canteen",
+      "itemId": "toughasnails:empty_copper_canteen",
+      "category": "FOOD",
+      "count": 1,
+      "buyCoin": "SILVER",
+      "buyCost": 1,
+      "sellCoin": "IRON",
+      "sellEarn": 4
+    },
+    {
+      "id": "food_golden_carrot",
+      "itemId": "minecraft:golden_carrot",
+      "category": "FOOD",
+      "count": 2,
+      "buyCoin": "SILVER",
+      "buyCost": 1,
+      "sellCoin": "IRON",
+      "sellEarn": 4
+    },
+    {
+      "id": "med_rag",
+      "itemId": "candy_medicine:rag",
+      "category": "MEDICAL",
+      "count": 4,
+      "buyCoin": "IRON",
+      "buyCost": 2,
+      "sellCoin": "IRON",
+      "sellEarn": 1
+    },
+    {
+      "id": "med_bandage",
+      "itemId": "candy_medicine:bandage",
+      "category": "MEDICAL",
+      "count": 2,
+      "buyCoin": "IRON",
+      "buyCost": 6,
+      "sellCoin": "IRON",
+      "sellEarn": 2
+    },
+    {
+      "id": "med_splint",
+      "itemId": "candy_medicine:splint",
+      "category": "MEDICAL",
+      "count": 1,
+      "buyCoin": "IRON",
+      "buyCost": 8,
+      "sellCoin": "IRON",
+      "sellEarn": 2
+    },
+    {
+      "id": "med_morphine",
+      "itemId": "candy_medicine:morphine",
+      "category": "MEDICAL",
+      "count": 1,
+      "buyCoin": "SILVER",
+      "buyCost": 1,
+      "sellCoin": "IRON",
+      "sellEarn": 3
+    },
+    {
+      "id": "ammo_9mm",
+      "itemId": "pointblank:ammo9mm",
+      "category": "AMMO",
+      "count": 16,
+      "buyCoin": "SILVER",
+      "buyCost": 1,
+      "sellCoin": "IRON",
+      "sellEarn": 4
+    },
+    {
+      "id": "ammo_45acp",
+      "itemId": "pointblank:ammo45acp",
+      "category": "AMMO",
+      "count": 16,
+      "buyCoin": "SILVER",
+      "buyCost": 1,
+      "sellCoin": "IRON",
+      "sellEarn": 4
+    },
+    {
+      "id": "ammo_12gauge",
+      "itemId": "pointblank:ammo12gauge",
+      "category": "AMMO",
+      "count": 12,
+      "buyCoin": "SILVER",
+      "buyCost": 2,
+      "sellCoin": "IRON",
+      "sellEarn": 6
+    },
+    {
+      "id": "ammo_545",
+      "itemId": "pointblank:ammo545",
+      "category": "AMMO",
+      "count": 16,
+      "buyCoin": "SILVER",
+      "buyCost": 2,
+      "sellCoin": "IRON",
+      "sellEarn": 7
+    },
+    {
+      "id": "ammo_556",
+      "itemId": "pointblank:ammo556",
+      "category": "AMMO",
+      "count": 16,
+      "buyCoin": "SILVER",
+      "buyCost": 2,
+      "sellCoin": "IRON",
+      "sellEarn": 7
+    },
+    {
+      "id": "ammo_762",
+      "itemId": "pointblank:ammo762",
+      "category": "AMMO",
+      "count": 16,
+      "buyCoin": "SILVER",
+      "buyCost": 3,
+      "sellCoin": "SILVER",
+      "sellEarn": 1
+    },
+    {
+      "id": "ammo_762x51",
+      "itemId": "pointblank:ammo762x51",
+      "category": "AMMO",
+      "count": 16,
+      "buyCoin": "SILVER",
+      "buyCost": 3,
+      "sellCoin": "SILVER",
+      "sellEarn": 1
+    },
+    {
+      "id": "ammo_338lapua",
+      "itemId": "pointblank:ammo338lapua",
+      "category": "AMMO",
+      "count": 10,
+      "buyCoin": "SILVER",
+      "buyCost": 5,
+      "sellCoin": "SILVER",
+      "sellEarn": 2
+    },
+    {
+      "id": "ammo_50bmg",
+      "itemId": "pointblank:ammo50bmg",
+      "category": "AMMO",
+      "count": 8,
+      "buyCoin": "SILVER",
+      "buyCost": 8,
+      "sellCoin": "SILVER",
+      "sellEarn": 3
+    },
+    {
+      "id": "wpn_glock17",
+      "itemId": "pointblank:glock17",
+      "category": "WEAPONS",
+      "count": 1,
+      "buyCoin": "SILVER",
+      "buyCost": 2,
+      "sellCoin": "IRON",
+      "sellEarn": 7
+    },
+    {
+      "id": "wpn_m1911a1",
+      "itemId": "pointblank:m1911a1",
+      "category": "WEAPONS",
+      "count": 1,
+      "buyCoin": "SILVER",
+      "buyCost": 2,
+      "sellCoin": "IRON",
+      "sellEarn": 7
+    },
+    {
+      "id": "wpn_m9",
+      "itemId": "pointblank:m9",
+      "category": "WEAPONS",
+      "count": 1,
+      "buyCoin": "SILVER",
+      "buyCost": 2,
+      "sellCoin": "IRON",
+      "sellEarn": 6
+    },
+    {
+      "id": "wpn_m870",
+      "itemId": "pointblank:m870",
+      "category": "WEAPONS",
+      "count": 1,
+      "buyCoin": "SILVER",
+      "buyCost": 3,
+      "sellCoin": "SILVER",
+      "sellEarn": 1
+    },
+    {
+      "id": "wpn_mp5",
+      "itemId": "pointblank:mp5",
+      "category": "WEAPONS",
+      "count": 1,
+      "buyCoin": "SILVER",
+      "buyCost": 4,
+      "sellCoin": "SILVER",
+      "sellEarn": 1
+    },
+    {
+      "id": "wpn_ump45",
+      "itemId": "pointblank:ump45",
+      "category": "WEAPONS",
+      "count": 1,
+      "buyCoin": "SILVER",
+      "buyCost": 4,
+      "sellCoin": "SILVER",
+      "sellEarn": 1
+    },
+    {
+      "id": "wpn_ak74",
+      "itemId": "pointblank:ak74",
+      "category": "WEAPONS",
+      "count": 1,
+      "buyCoin": "SILVER",
+      "buyCost": 5,
+      "sellCoin": "SILVER",
+      "sellEarn": 2
+    },
+    {
+      "id": "wpn_g36c",
+      "itemId": "pointblank:g36c",
+      "category": "WEAPONS",
+      "count": 1,
+      "buyCoin": "SILVER",
+      "buyCost": 5,
+      "sellCoin": "SILVER",
+      "sellEarn": 2
+    },
+    {
+      "id": "wpn_m16a1",
+      "itemId": "pointblank:m16a1",
+      "category": "WEAPONS",
+      "count": 1,
+      "buyCoin": "SILVER",
+      "buyCost": 5,
+      "sellCoin": "SILVER",
+      "sellEarn": 2
+    },
+    {
+      "id": "wpn_ak47",
+      "itemId": "pointblank:ak47",
+      "category": "WEAPONS",
+      "count": 1,
+      "buyCoin": "SILVER",
+      "buyCost": 7,
+      "sellCoin": "SILVER",
+      "sellEarn": 2
+    },
+    {
+      "id": "wpn_m4a1",
+      "itemId": "pointblank:m4a1",
+      "category": "WEAPONS",
+      "count": 1,
+      "buyCoin": "SILVER",
+      "buyCost": 8,
+      "sellCoin": "SILVER",
+      "sellEarn": 3
+    },
+    {
+      "id": "wpn_hk416",
+      "itemId": "pointblank:hk416",
+      "category": "WEAPONS",
+      "count": 1,
+      "buyCoin": "SILVER",
+      "buyCost": 8,
+      "sellCoin": "SILVER",
+      "sellEarn": 3
+    },
+    {
+      "id": "wpn_scarl",
+      "itemId": "pointblank:scarl",
+      "category": "WEAPONS",
+      "count": 1,
+      "buyCoin": "SILVER",
+      "buyCost": 8,
+      "sellCoin": "SILVER",
+      "sellEarn": 3
+    },
+    {
+      "id": "wpn_g3",
+      "itemId": "pointblank:g3",
+      "category": "WEAPONS",
+      "count": 1,
+      "buyCoin": "SILVER",
+      "buyCost": 7,
+      "sellCoin": "SILVER",
+      "sellEarn": 2
+    },
+    {
+      "id": "wpn_mk14ebr",
+      "itemId": "pointblank:mk14ebr",
+      "category": "WEAPONS",
+      "count": 1,
+      "buyCoin": "SILVER",
+      "buyCost": 9,
+      "sellCoin": "SILVER",
+      "sellEarn": 3
+    },
+    {
+      "id": "wpn_l96a1",
+      "itemId": "pointblank:l96a1",
+      "category": "WEAPONS",
+      "count": 1,
+      "buyCoin": "GOLD",
+      "buyCost": 1,
+      "sellCoin": "SILVER",
+      "sellEarn": 4
+    },
+    {
+      "id": "wpn_c14",
+      "itemId": "pointblank:c14",
+      "category": "WEAPONS",
+      "count": 1,
+      "buyCoin": "GOLD",
+      "buyCost": 1,
+      "sellCoin": "SILVER",
+      "sellEarn": 4
+    },
+    {
+      "id": "wpn_wa2000",
+      "itemId": "pointblank:wa2000",
+      "category": "WEAPONS",
+      "count": 1,
+      "buyCoin": "GOLD",
+      "buyCost": 1,
+      "sellCoin": "SILVER",
+      "sellEarn": 4
+    },
+    {
+      "id": "wpn_m249",
+      "itemId": "pointblank:m249",
+      "category": "WEAPONS",
+      "count": 1,
+      "buyCoin": "GOLD",
+      "buyCost": 1,
+      "sellCoin": "SILVER",
+      "sellEarn": 5
+    },
+    {
+      "id": "wpn_xm7",
+      "itemId": "pointblank:xm7",
+      "category": "WEAPONS",
+      "count": 1,
+      "buyCoin": "GOLD",
+      "buyCost": 2,
+      "sellCoin": "SILVER",
+      "sellEarn": 6
+    },
+    {
+      "id": "wpn_gm6lynx",
+      "itemId": "pointblank:gm6lynx",
+      "category": "WEAPONS",
+      "count": 1,
+      "buyCoin": "GOLD",
+      "buyCost": 2,
+      "sellCoin": "SILVER",
+      "sellEarn": 7
+    },
+    {
+      "id": "att_holographic558",
+      "itemId": "pointblank:holographic558",
+      "category": "ATTACHMENTS",
+      "count": 1,
+      "buyCoin": "SILVER",
+      "buyCost": 2,
+      "sellCoin": "IRON",
+      "sellEarn": 6
+    },
+    {
+      "id": "att_acog",
+      "itemId": "pointblank:acog",
+      "category": "ATTACHMENTS",
+      "count": 1,
+      "buyCoin": "SILVER",
+      "buyCost": 3,
+      "sellCoin": "SILVER",
+      "sellEarn": 1
+    },
+    {
+      "id": "att_specter",
+      "itemId": "pointblank:specter",
+      "category": "ATTACHMENTS",
+      "count": 1,
+      "buyCoin": "SILVER",
+      "buyCost": 4,
+      "sellCoin": "SILVER",
+      "sellEarn": 1
+    },
+    {
+      "id": "att_drake_scope",
+      "itemId": "pointblank:drake_scope",
+      "category": "ATTACHMENTS",
+      "count": 1,
+      "buyCoin": "SILVER",
+      "buyCost": 6,
+      "sellCoin": "SILVER",
+      "sellEarn": 2
+    },
+    {
+      "id": "att_ar_suppressor",
+      "itemId": "pointblank:ar_suppressor",
+      "category": "ATTACHMENTS",
+      "count": 1,
+      "buyCoin": "SILVER",
+      "buyCost": 3,
+      "sellCoin": "SILVER",
+      "sellEarn": 1
+    },
+    {
+      "id": "att_ak_suppressor",
+      "itemId": "pointblank:ak_suppressor",
+      "category": "ATTACHMENTS",
+      "count": 1,
+      "buyCoin": "SILVER",
+      "buyCost": 3,
+      "sellCoin": "SILVER",
+      "sellEarn": 1
+    },
+    {
+      "id": "backpack_small",
+      "itemId": "backpack:small_backpack",
+      "category": "SURVIVAL",
+      "count": 1,
+      "buyCoin": "SILVER",
+      "buyCost": 2,
+      "sellCoin": "IRON",
+      "sellEarn": 6
+    },
+    {
+      "id": "backpack_medium",
+      "itemId": "backpack:medium_backpack",
+      "category": "SURVIVAL",
+      "count": 1,
+      "buyCoin": "SILVER",
+      "buyCost": 5,
+      "sellCoin": "SILVER",
+      "sellEarn": 2
+    },
+    {
+      "id": "backpack_large",
+      "itemId": "backpack:large_backpack",
+      "category": "SURVIVAL",
+      "count": 1,
+      "buyCoin": "GOLD",
+      "buyCost": 1,
+      "sellCoin": "SILVER",
+      "sellEarn": 4
+    },
+    {
+      "id": "armor_leather_helmet",
+      "itemId": "minecraft:leather_helmet",
+      "category": "SURVIVAL",
+      "count": 1,
+      "buyCoin": "IRON",
+      "buyCost": 4,
+      "sellCoin": "IRON",
+      "sellEarn": 1
+    },
+    {
+      "id": "armor_leather_chestplate",
+      "itemId": "minecraft:leather_chestplate",
+      "category": "SURVIVAL",
+      "count": 1,
+      "buyCoin": "IRON",
+      "buyCost": 8,
+      "sellCoin": "IRON",
+      "sellEarn": 2
+    },
+    {
+      "id": "armor_leather_leggings",
+      "itemId": "minecraft:leather_leggings",
+      "category": "SURVIVAL",
+      "count": 1,
+      "buyCoin": "IRON",
+      "buyCost": 6,
+      "sellCoin": "IRON",
+      "sellEarn": 2
+    },
+    {
+      "id": "armor_leather_boots",
+      "itemId": "minecraft:leather_boots",
+      "category": "SURVIVAL",
+      "count": 1,
+      "buyCoin": "IRON",
+      "buyCost": 4,
+      "sellCoin": "IRON",
+      "sellEarn": 1
+    },
+    {
+      "id": "armor_chainmail_helmet",
+      "itemId": "minecraft:chainmail_helmet",
+      "category": "SURVIVAL",
+      "count": 1,
+      "buyCoin": "SILVER",
+      "buyCost": 1,
+      "sellCoin": "IRON",
+      "sellEarn": 4
+    },
+    {
+      "id": "armor_chainmail_chestplate",
+      "itemId": "minecraft:chainmail_chestplate",
+      "category": "SURVIVAL",
+      "count": 1,
+      "buyCoin": "SILVER",
+      "buyCost": 2,
+      "sellCoin": "IRON",
+      "sellEarn": 7
+    },
+    {
+      "id": "armor_chainmail_leggings",
+      "itemId": "minecraft:chainmail_leggings",
+      "category": "SURVIVAL",
+      "count": 1,
+      "buyCoin": "SILVER",
+      "buyCost": 2,
+      "sellCoin": "IRON",
+      "sellEarn": 6
+    },
+    {
+      "id": "armor_chainmail_boots",
+      "itemId": "minecraft:chainmail_boots",
+      "category": "SURVIVAL",
+      "count": 1,
+      "buyCoin": "SILVER",
+      "buyCost": 1,
+      "sellCoin": "IRON",
+      "sellEarn": 4
+    },
+    {
+      "id": "armor_iron_helmet",
+      "itemId": "minecraft:iron_helmet",
+      "category": "SURVIVAL",
+      "count": 1,
+      "buyCoin": "SILVER",
+      "buyCost": 3,
+      "sellCoin": "SILVER",
+      "sellEarn": 1
+    },
+    {
+      "id": "armor_iron_chestplate",
+      "itemId": "minecraft:iron_chestplate",
+      "category": "SURVIVAL",
+      "count": 1,
+      "buyCoin": "SILVER",
+      "buyCost": 5,
+      "sellCoin": "SILVER",
+      "sellEarn": 2
+    },
+    {
+      "id": "armor_iron_leggings",
+      "itemId": "minecraft:iron_leggings",
+      "category": "SURVIVAL",
+      "count": 1,
+      "buyCoin": "SILVER",
+      "buyCost": 4,
+      "sellCoin": "SILVER",
+      "sellEarn": 1
+    },
+    {
+      "id": "armor_iron_boots",
+      "itemId": "minecraft:iron_boots",
+      "category": "SURVIVAL",
+      "count": 1,
+      "buyCoin": "SILVER",
+      "buyCost": 3,
+      "sellCoin": "SILVER",
+      "sellEarn": 1
+    },
+    {
+      "id": "tool_iron_axe",
+      "itemId": "minecraft:iron_axe",
+      "category": "SURVIVAL",
+      "count": 1,
+      "buyCoin": "SILVER",
+      "buyCost": 1,
+      "sellCoin": "IRON",
+      "sellEarn": 3
+    },
+    {
+      "id": "mat_iron_ingot",
+      "itemId": "minecraft:iron_ingot",
+      "category": "SURVIVAL",
+      "count": 1,
+      "buyCoin": "IRON",
+      "buyCost": 8,
+      "sellCoin": "IRON",
+      "sellEarn": 2
+    },
+    {
+      "id": "mat_gunmetal_nugget",
+      "itemId": "pointblank:gunmetal_nugget",
+      "category": "SURVIVAL",
+      "count": 4,
+      "buyCoin": "IRON",
+      "buyCost": 3,
+      "sellCoin": "IRON",
+      "sellEarn": 1
+    },
+    {
+      "id": "mat_gunmetal_ingot",
+      "itemId": "pointblank:gunmetal_ingot",
+      "category": "SURVIVAL",
+      "count": 1,
+      "buyCoin": "SILVER",
+      "buyCost": 1,
+      "sellCoin": "IRON",
+      "sellEarn": 3
+    },
+    {
+      "id": "car_canister_empty",
+      "itemId": "candy_car:empty_canister",
+      "category": "PARTS",
+      "count": 1,
+      "buyCoin": "SILVER",
+      "buyCost": 1,
+      "sellCoin": "IRON",
+      "sellEarn": 3
+    },
+    {
+      "id": "car_canister_fuel",
+      "itemId": "candy_car:fuel_canister",
+      "category": "PARTS",
+      "count": 1,
+      "buyCoin": "SILVER",
+      "buyCost": 3,
+      "sellCoin": "SILVER",
+      "sellEarn": 1
+    },
+    {
+      "id": "car_wheel",
+      "itemId": "candy_car:car_wheel",
+      "category": "PARTS",
+      "count": 1,
+      "buyCoin": "SILVER",
+      "buyCost": 4,
+      "sellCoin": "SILVER",
+      "sellEarn": 1
+    },
+    {
+      "id": "car_seat",
+      "itemId": "candy_car:car_seat",
+      "category": "PARTS",
+      "count": 1,
+      "buyCoin": "SILVER",
+      "buyCost": 3,
+      "sellCoin": "SILVER",
+      "sellEarn": 1
+    },
+    {
+      "id": "car_chassis",
+      "itemId": "candy_car:car_chassis",
+      "category": "PARTS",
+      "count": 1,
+      "buyCoin": "SILVER",
+      "buyCost": 8,
+      "sellCoin": "SILVER",
+      "sellEarn": 3
+    },
+    {
+      "id": "car_engine",
+      "itemId": "candy_car:car_engine",
+      "category": "PARTS",
+      "count": 1,
+      "buyCoin": "SILVER",
+      "buyCost": 12,
+      "sellCoin": "SILVER",
+      "sellEarn": 4
+    }
+  ],
+  "exchanges": [
+    {
+      "id": "ex_iron_to_silver",
+      "inCoin": "IRON",
+      "inCount": 10,
+      "outCoin": "SILVER",
+      "outCount": 1
+    },
+    {
+      "id": "ex_silver_to_gold",
+      "inCoin": "SILVER",
+      "inCount": 10,
+      "outCoin": "GOLD",
+      "outCount": 1
+    },
+    {
+      "id": "ex_gold_to_silver",
+      "inCoin": "GOLD",
+      "inCount": 1,
+      "outCoin": "SILVER",
+      "outCount": 10
+    },
+    {
+      "id": "ex_silver_to_iron",
+      "inCoin": "SILVER",
+      "inCount": 1,
+      "outCoin": "IRON",
+      "outCount": 10
+    }
+  ]
+}

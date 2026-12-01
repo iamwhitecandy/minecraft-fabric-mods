@@ -1,0 +1,21 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.example.backpack.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "PlayerEntityMixin",
+    "ServerPlayerEntityMixin",
+    "InventoryMixin",
+    "InventoryMenuMixin",
+    "AbstractContainerMenuMixin",
+    "SlotMixin"
+  ],
+  "client": [
+    "InventoryScreenMixin",
+    "PlayerRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

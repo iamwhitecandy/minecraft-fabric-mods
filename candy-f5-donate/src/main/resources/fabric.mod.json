@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "candy-f5-donate",
+  "version": "1.0.0",
+  "name": "Candy F5 Donate",
+  "description": "Opens DayZ Donate Menu on F5 for ServerCandy",
+  "authors": [
+    "iamwhitecandy"
+  ],
+  "contact": {
+    "homepage": "https://example.com"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.servercandy.f5donate.CandyF5DonateClient"
+    ]
+  },
+  "mixins": [
+    "candy-f5-donate.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21"
+  }
+}

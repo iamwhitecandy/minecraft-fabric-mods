@@ -1,0 +1,22 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.servercandy.stamina.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "refmap": "candy-stamina-refmap.json",
+  "plugin": "com.servercandy.stamina.mixin.walljump.WallJumpMixinPlugin",
+  "mixins": [
+    "PlayerEntityMixin",
+    "ServerPlayerEntityMixin"
+  ],
+  "client": [
+    "ClientPlayerEntityMixin",
+    "InGameHudMixin",
+    "MinecraftClientMixin",
+    "walljump.WallJumpLogicMixin",
+    "walljump.DoubleJumpLogicMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

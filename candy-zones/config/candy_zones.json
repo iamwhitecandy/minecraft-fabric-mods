@@ -1,0 +1,29 @@
+{
+  "zones": [
+    {
+      "id": "trader_circle",
+      "name": "trader_circle",
+      "dimension": "minecraft:overworld",
+      "priority": 10,
+      "enabled": true,
+      "shape": {
+        "type": "CIRCLE",
+        "centerX": 50.0,
+        "centerZ": -50.0,
+        "radius": 120.0
+      },
+      "flags": {
+        "vehicle_damage": false,
+        "set_spawn": false,
+        "gun_damage": false,
+        "vehicle_theft": false,
+        "pvp": false,
+        "zombie_damage": false,
+        "building": false,
+        "zombie_spawn": false
+      },
+      "enterTitle": "§a§l[ БЕЗОПАСНАЯ ЗОНА ]",
+      "exitTitle": "§c§l[ ОПАСНАЯ ЗОНА ]"
+    }
+  ]
+}

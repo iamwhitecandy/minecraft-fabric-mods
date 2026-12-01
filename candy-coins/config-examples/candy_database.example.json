@@ -1,0 +1,13 @@
+{
+  "enabled": true,
+  "host": "127.0.0.1",
+  "port": 3306,
+  "database": "candy_coins",
+  "user": "your_db_user",
+  "password": "YOUR_DB_PASSWORD",
+  "tableName": "users",
+  "usernameColumn": "username",
+  "balanceColumn": "balance",
+  "telegramBotUsername": "YOUR_TELEGRAM_BOT",
+  "connectionTimeoutSeconds": 5
+}

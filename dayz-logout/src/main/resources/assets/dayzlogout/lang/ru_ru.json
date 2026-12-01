@@ -1,0 +1,14 @@
+{
+  "dayzlogout.button.safe_exit": "Безопасный выход (%s с)",
+  "dayzlogout.button.safe_exit_short": "Безопасный выход",
+  "dayzlogout.button.quick_exit": "Выйти сразу (манекен 30 с)",
+  "dayzlogout.button.cancel": "Отмена",
+  "dayzlogout.screen.safe_exit_title": "Безопасный выход из игры",
+  "dayzlogout.screen.remaining_time": "Осталось: %s сек.",
+  "dayzlogout.screen.damage_warning": "ВНИМАНИЕ! ПОЛУЧЕН УРОН! Таймер сброшен!",
+  "dayzlogout.screen.info": "Не закрывайте игру. При выходе сейчас персонаж останется на сервере на 30 сек!",
+  "dayzlogout.disconnect.safe_success": "Вы успешно и безопасно покинули сервер.",
+  "dayzlogout.dummy.nametag": "[Вышел] %s (%sс)",
+  "dayzlogout.dummy.killed": "Ваш персонаж погиб на сервере после выхода!",
+  "entity.dayzlogout.combat_dummy": "Манекен игрока"
+}

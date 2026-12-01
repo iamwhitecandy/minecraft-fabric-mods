@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "adminlootspawner",
+  "version": "${version}",
+  "name": "Admin Loot Spawner",
+  "description": "Invisible admin loot spawner blocks with custom despawn/respawn cycles and creative config GUI.",
+  "authors": [
+    "iamwhitecandy"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/adminlootspawner/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.adminlootspawner.AdminLootSpawnerMod"
+    ],
+    "client": [
+      "com.adminlootspawner.client.AdminLootSpawnerClient"
+    ]
+  },
+  "mixins": [
+    "adminlootspawner.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "item.candy_flashlight.flashlight": "Tactical Flashlight",
+  "item.candy_flashlight.nvg": "Night Vision Goggles (NVG)",
+  "item.candy_flashlight.battery": "9V Battery",
+
+  "key.category.candy_flashlight": "Candy Tactical",
+  "key.candy_flashlight.toggle": "Toggle Flashlight / NVG",
+  "key.candy_flashlight.reload": "Reload with Battery",
+  "key.candy_flashlight.unload": "Unload Weapon / Tactical Device",
+
+  "tooltip.candy_flashlight.battery_charge": "⚡ Battery: %d%% (%s)",
+  "tooltip.candy_flashlight.status_on": "▶ Status: [ON]",
+  "tooltip.candy_flashlight.status_off": "▷ Status: [OFF]",
+  "tooltip.candy_flashlight.hint_toggle": "Press [L] to toggle device",
+  "tooltip.candy_flashlight.hint_reload": "Click with battery in inventory (RMB/LMB) to insert",
+  "tooltip.candy_flashlight.hint_unload": "Right-click with empty cursor in inventory to extract battery",
+  "tooltip.candy_flashlight.battery_desc": "9V Battery for tactical flashlights and night vision goggles.",
+  "tooltip.candy_flashlight.battery_action": "Click (RMB/LMB) on flashlight in inventory to install.",
+
+  "message.candy_flashlight.battery_recharged": "§a[⚡] Battery replaced: 100% (10 minutes)",
+  "message.candy_flashlight.battery_depleted": "§c[⚡] Battery depleted! Press [R] with a battery in inventory",
+  "message.candy_flashlight.battery_unloaded": "§e[⚡] 9V Battery extracted from device",
+  "message.candy_flashlight.device_already_empty": "§e[⚡] Device is already empty and contains no battery",
+  "message.candy_flashlight.no_device": "§e[⚡] No tactical device equipped in slot!",
+  "message.candy_flashlight.no_device_or_weapon_to_unload": "§e[⚡] No loaded weapon or tactical device to unload!",
+  "message.candy_flashlight.already_charged": "§a[⚡] Battery is already fully charged (100%)",
+  "message.candy_flashlight.no_battery_in_inventory": "§c[⚡] No 9V battery found in inventory for reload!",
+  "message.candy_flashlight.weapon_unloaded": "§6[🔫] Weapon unloaded: +%d x %s",
+  "message.candy_flashlight.weapon_already_empty": "§e[🔫] Weapon magazine is already empty!"
+}

@@ -1,0 +1,18 @@
+{
+  "block.adminlootspawner.loot_spawner": "Admin Loot Spawner",
+  "itemGroup.adminlootspawner.general": "Admin Loot Spawner",
+  "gui.adminlootspawner.title": "Loot Spawner Configuration",
+  "gui.adminlootspawner.loot_table": "Loot Table ID:",
+  "gui.adminlootspawner.despawn_time": "Despawn Time (minutes):",
+  "gui.adminlootspawner.respawn_delay": "Respawn Delay (seconds):",
+  "gui.adminlootspawner.offset_y": "Spawn Y-Offset:",
+  "gui.adminlootspawner.items_count": "Items Amount:",
+  "gui.adminlootspawner.save": "Save",
+  "gui.adminlootspawner.cancel": "Cancel",
+  "gui.adminlootspawner.spawn_now": "Spawn Now",
+  "gui.adminlootspawner.clear_loot": "Clear Loot",
+  "gui.adminlootspawner.presets": "Presets:",
+  "message.adminlootspawner.saved": "Loot spawner settings saved!",
+  "message.adminlootspawner.spawned": "Loot successfully spawned!",
+  "message.adminlootspawner.cleared": "Spawned loot cleared!"
+}

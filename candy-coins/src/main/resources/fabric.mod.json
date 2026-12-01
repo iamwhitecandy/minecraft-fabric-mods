@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "candy-coins",
+  "version": "${version}",
+  "name": "Candy Coins",
+  "description": "Trading currency for CandyServer DayZ: Iron, Silver and Gold coins",
+  "authors": [
+    "iamwhitecandy"
+  ],
+  "contact": {
+    "homepage": "https://example.com"
+  },
+  "license": "MIT",
+  "icon": "assets/candy_coins/textures/item/gold_coin.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.servercandy.coins.CandyCoinsMod"
+    ],
+    "client": [
+      "com.servercandy.coins.client.CandyCoinsClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

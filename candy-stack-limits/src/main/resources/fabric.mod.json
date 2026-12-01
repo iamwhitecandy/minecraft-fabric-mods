@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "candy_stack_limits",
+  "version": "${version}",
+  "name": "Candy Stack Limits",
+  "description": "Realistic DayZ-style item stack limits for foods, drinks, and resources.",
+  "authors": [
+    "iamwhitecandy"
+  ],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.servercandy.stacks.CandyStackLimitsMod"
+    ]
+  },
+  "mixins": [
+    "candy_stack_limits.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21"
+  }
+}

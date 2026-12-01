@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "custommenu",
+  "version": "${version}",
+  "name": "Custom Main Menu",
+  "description": "Custom main menu with direct connect and black background",
+  "authors": [
+    "iamwhitecandy"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.custommenu.CustomMenuMod"
+    ]
+  },
+  "mixins": [
+    "custommenu.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

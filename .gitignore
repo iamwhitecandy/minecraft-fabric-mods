@@ -1,0 +1,41 @@
+# Gradle / Java build outputs
+.gradle/
+**/build/
+**/out/
+**/bin/
+*.class
+*.jar
+!**/gradle/wrapper/gradle-wrapper.jar
+
+# Minecraft run directories
+**/run/
+**/logs/
+**/crash-reports/
+
+# Local secrets & runtime configs
+.env
+*.env.local
+candy_api.json
+candy_database.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# IDEs & editors
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+.eclipse/
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+*:Zone.Identifier

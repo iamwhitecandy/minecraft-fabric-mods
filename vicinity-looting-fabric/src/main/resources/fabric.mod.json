@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "vicinity_looting",
+  "version": "${version}",
+  "name": "DayZ Vicinity Looting",
+  "description": "Adds a DayZ-style Vicinity looting panel to the inventory screen to pick up nearby items.",
+  "authors": [
+    "iamwhitecandy"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.vicinity.looting.VicinityLootingMod"
+    ],
+    "client": [
+      "com.vicinity.looting.client.VicinityLootingClient"
+    ]
+  },
+  "mixins": [
+    "vicinity_looting.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

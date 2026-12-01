@@ -1,0 +1,30 @@
+{
+  "item.candy_flashlight.flashlight": "Тактический фонарик",
+  "item.candy_flashlight.nvg": "ПНВ (Прибор ночного видения)",
+  "item.candy_flashlight.battery": "Батарейка 9V",
+
+  "key.category.candy_flashlight": "Candy Tactical",
+  "key.candy_flashlight.toggle": "Вкл/Выкл фонарик / ПНВ",
+  "key.candy_flashlight.reload": "Зарядить батарейкой",
+  "key.candy_flashlight.unload": "Разрядить оружие / прибор",
+
+  "tooltip.candy_flashlight.battery_charge": "⚡ Батарея: %d%% (%s)",
+  "tooltip.candy_flashlight.status_on": "▶ Статус: [ВКЛЮЧЕН]",
+  "tooltip.candy_flashlight.status_off": "▷ Статус: [ВЫКЛЮЧЕН]",
+  "tooltip.candy_flashlight.hint_toggle": "Нажмите [L] для включения/выключения",
+  "tooltip.candy_flashlight.hint_reload": "ПКМ/ЛКМ батарейкой в инвентаре — вставить",
+  "tooltip.candy_flashlight.hint_unload": "ПКМ пустым курсором в инвентаре — извлечь батарейку",
+  "tooltip.candy_flashlight.battery_desc": "Элемент питания 9V для тактического фонарика и ПНВ.",
+  "tooltip.candy_flashlight.battery_action": "ПКМ/ЛКМ по фонарику в инвентаре для установки.",
+
+  "message.candy_flashlight.battery_recharged": "§a[⚡] Батарея успешно заменена: 100% (10 минут)",
+  "message.candy_flashlight.battery_depleted": "§c[⚡] Батарея разряжена! Нажмите [R] с батарейкой в инвентаре",
+  "message.candy_flashlight.battery_unloaded": "§e[⚡] Батарейка 9V извлечена из прибора",
+  "message.candy_flashlight.device_already_empty": "§e[⚡] Прибор уже пуст и не содержит батарейку",
+  "message.candy_flashlight.no_device": "§e[⚡] Тактический прибор не экипирован в слот!",
+  "message.candy_flashlight.no_device_or_weapon_to_unload": "§e[⚡] Нет заряженного прибора или оружия для разрядки!",
+  "message.candy_flashlight.already_charged": "§a[⚡] Батарея уже полностью заряжена (100%)",
+  "message.candy_flashlight.no_battery_in_inventory": "§c[⚡] В инвентаре нет батарейки 9V для перезарядки!",
+  "message.candy_flashlight.weapon_unloaded": "§6[🔫] Оружие разряжено: +%d шт. %s",
+  "message.candy_flashlight.weapon_already_empty": "§e[🔫] Магазин оружия уже пуст!"
+}

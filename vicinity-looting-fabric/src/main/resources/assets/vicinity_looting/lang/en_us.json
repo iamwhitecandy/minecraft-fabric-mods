@@ -1,0 +1,5 @@
+{
+  "gui.vicinity_looting.title": "Vicinity",
+  "gui.vicinity_looting.empty": "No items nearby",
+  "gui.vicinity_looting.hint": "LMB: Pick up | Shift+LMB: Take stack"
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "candy_car",
+  "version": "${version}",
+  "name": "Candy Car (DayZ Offroader)",
+  "description": "Realistic DayZ 4x4 Offroader vehicle with trunk inventory, roadkill physics, headlights, horn, damage and fuel.",
+  "authors": [
+    "iamwhitecandy"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/candy_car/textures/item/dayz_car.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.servercandy.car.CandyCarMod"
+    ],
+    "client": [
+      "com.servercandy.car.client.CandyCarClientMod"
+    ]
+  },
+  "mixins": [
+    "candy_car.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

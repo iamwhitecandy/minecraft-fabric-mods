@@ -1,0 +1,30 @@
+{
+  "item.candy_flashlight.flashlight": "Тактичний ліхтарик",
+  "item.candy_flashlight.nvg": "ПНБ (Прилад нічного бачення)",
+  "item.candy_flashlight.battery": "Батарейка 9V",
+
+  "key.category.candy_flashlight": "Candy Tactical",
+  "key.candy_flashlight.toggle": "Увімк/Вимк ліхтарик / ПНБ",
+  "key.candy_flashlight.reload": "Зарядити батарейкою",
+  "key.candy_flashlight.unload": "Розрядити зброю / прилад",
+
+  "tooltip.candy_flashlight.battery_charge": "⚡ Батарея: %d%% (%s)",
+  "tooltip.candy_flashlight.status_on": "▶ Статус: [УВІМКНЕНО]",
+  "tooltip.candy_flashlight.status_off": "▷ Статус: [ВИМКНЕНО]",
+  "tooltip.candy_flashlight.hint_toggle": "Натисніть [L] для увімкнення/вимкнення",
+  "tooltip.candy_flashlight.hint_reload": "Натисніть [R] для заміни батарейки",
+  "tooltip.candy_flashlight.hint_unload": "Натисніть [U] або [Shift+R] / ПКМ в інвентарі для вилучення",
+  "tooltip.candy_flashlight.battery_desc": "Елемент живлення 9V для тактичного ліхтарика та ПНБ.",
+  "tooltip.candy_flashlight.battery_action": "Вистачає на 10 хвилин безперервної роботи. ПКМ по приладу або [R] при надягненому приладі.",
+
+  "message.candy_flashlight.battery_recharged": "§a[⚡] Батарея успішно замінена: 100% (10 хвилин)",
+  "message.candy_flashlight.battery_depleted": "§c[⚡] Батарея розряджена! Натисніть [R] з батарейкою в інвентарі",
+  "message.candy_flashlight.battery_unloaded": "§e[⚡] Батарейка 9V вилучена з приладу",
+  "message.candy_flashlight.device_already_empty": "§e[⚡] Прилад вже порожній і не містить батарейки",
+  "message.candy_flashlight.no_device": "§e[⚡] Тактичний прилад не споряджений у слот!",
+  "message.candy_flashlight.no_device_or_weapon_to_unload": "§e[⚡] Немає зарядженого приладу або зброї для розрядки!",
+  "message.candy_flashlight.already_charged": "§a[⚡] Батарея вже повністю заряджена (100%)",
+  "message.candy_flashlight.no_battery_in_inventory": "§c[⚡] В інвентарі немає батарейки 9V для перезарядки!",
+  "message.candy_flashlight.weapon_unloaded": "§6[🔫] Зброя розряджена: +%d шт. %s",
+  "message.candy_flashlight.weapon_already_empty": "§e[🔫] Магазин зброї вже порожній!"
+}

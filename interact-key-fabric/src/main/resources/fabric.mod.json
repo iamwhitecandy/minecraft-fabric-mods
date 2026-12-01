@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "interactkey",
+  "version": "1.2.0",
+  "name": "Interact Key",
+  "description": "Dedicated key for interacting with blocks and entities (doors, chests, NPCs).",
+  "authors": [
+    "iamwhitecandy"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.servercandy.interactkey.InteractKeyMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "1.21.1",
+    "fabric-key-binding-api-v1": "*",
+    "fabric-lifecycle-events-v1": "*"
+  }
+}

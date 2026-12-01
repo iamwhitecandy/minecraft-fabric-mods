@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.servercandy.medicine.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "HungerManagerAccessor",
+    "LivingEntityMixin",
+    "PlayerScreenHandlerMixin",
+    "StatusEffectUtilMixin"
+  ],
+  "client": [
+    "InventoryScreenMixin",
+    "SlotAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

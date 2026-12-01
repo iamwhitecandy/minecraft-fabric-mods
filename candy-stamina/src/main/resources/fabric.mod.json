@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "candy_stamina",
+  "version": "${version}",
+  "name": "Candy Stamina",
+  "description": "Stamina and endurance system by ServerCandy. Consumes stamina on jumping and sprinting, fully integrated with Wall-Jump parkour.",
+  "authors": [
+    "iamwhitecandy"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/candy_stamina/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.servercandy.stamina.CandyStaminaMod"
+    ],
+    "client": [
+      "com.servercandy.stamina.CandyStaminaClient"
+    ]
+  },
+  "mixins": [
+    "candy_stamina.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

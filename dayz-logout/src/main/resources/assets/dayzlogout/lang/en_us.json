@@ -1,0 +1,14 @@
+{
+  "dayzlogout.button.safe_exit": "Safe Exit (%s s)",
+  "dayzlogout.button.safe_exit_short": "Safe Exit",
+  "dayzlogout.button.quick_exit": "Exit Now (30s Dummy)",
+  "dayzlogout.button.cancel": "Cancel",
+  "dayzlogout.screen.safe_exit_title": "Safe Disconnect",
+  "dayzlogout.screen.remaining_time": "Remaining: %s sec",
+  "dayzlogout.screen.damage_warning": "WARNING! DAMAGE RECEIVED! Timer reset!",
+  "dayzlogout.screen.info": "Do not close the game. Exiting now leaves your character on the server for 30s!",
+  "dayzlogout.disconnect.safe_success": "You have safely disconnected from the server.",
+  "dayzlogout.dummy.nametag": "[Logged Out] %s (%ss)",
+  "dayzlogout.dummy.killed": "Your character was killed on the server after disconnecting!",
+  "entity.dayzlogout.combat_dummy": "Player Combat Dummy"
+}

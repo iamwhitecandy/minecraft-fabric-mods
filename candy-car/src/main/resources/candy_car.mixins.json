@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.servercandy.car.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ServerPlayerEntityMixin",
+    "EntityImmovableMixin",
+    "LivingEntityImmovableMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

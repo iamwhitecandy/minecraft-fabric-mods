@@ -1,0 +1,18 @@
+{
+  "block.adminlootspawner.loot_spawner": "Админский спавнер лута",
+  "itemGroup.adminlootspawner.general": "Спавнер лута",
+  "gui.adminlootspawner.title": "Настройка спавнера лута",
+  "gui.adminlootspawner.loot_table": "ID таблицы лута (Loot Table):",
+  "gui.adminlootspawner.despawn_time": "Время жизни лута (в минутах):",
+  "gui.adminlootspawner.respawn_delay": "Задержка респавна (в секундах):",
+  "gui.adminlootspawner.offset_y": "Смещение по высоте (Y-Offset):",
+  "gui.adminlootspawner.items_count": "Количество предметов:",
+  "gui.adminlootspawner.save": "Сохранить",
+  "gui.adminlootspawner.cancel": "Отмена",
+  "gui.adminlootspawner.spawn_now": "Заспавнить сейчас",
+  "gui.adminlootspawner.clear_loot": "Очистить лут",
+  "gui.adminlootspawner.presets": "Шаблоны:",
+  "message.adminlootspawner.saved": "Настройки спавнера сохранены!",
+  "message.adminlootspawner.spawned": "Лут успешно сгенерирован!",
+  "message.adminlootspawner.cleared": "Текущий лут очищен!"
+}

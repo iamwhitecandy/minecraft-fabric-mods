@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "candy_flashlight",
+  "version": "${version}",
+  "name": "Candy Flashlight & Tactical Gear",
+  "description": "Tactical flashlights, night vision goggles, batteries, dedicated equipment slot and darker nights for DayZ Fabric.",
+  "authors": [
+    "iamwhitecandy"
+  ],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.servercandy.flashlight.CandyFlashlightMod"
+    ],
+    "client": [
+      "com.servercandy.flashlight.CandyFlashlightClient"
+    ]
+  },
+  "mixins": [
+    "candy_flashlight.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

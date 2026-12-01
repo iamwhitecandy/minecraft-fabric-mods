@@ -1,0 +1,9 @@
+.gradle/
+build/
+bin/
+out/
+.idea/
+*.iml
+.vscode/
+generate_textures.py
+logs/
